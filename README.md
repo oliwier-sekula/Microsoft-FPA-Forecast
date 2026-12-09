@@ -1,7 +1,7 @@
 # Microsoft FP&A Forecast
 
 An Excel portfolio project forecasting Microsoft’s FY2027 revenue and operating income using Q1 FY2027 results and historical financial statements.
-
+![Microsoft FY2027 forecast compared with historical revenue and operating income](./executive-summary.png)
 ## Results
 
 | Metric | FY2026 actual | FY2027 forecast |
