@@ -27,4 +27,4 @@ To reach the full-year forecast, revenue in Q2–Q4 combined would need to grow 
 
 Start with `Executive_Summary` for the results and charts. Open `FY2027 FORECAST` to inspect the formulas and margin scenarios. Historical figures come from Microsoft’s financial filings, with source references in `CELL_SOURCES`.
 
-[Download the Excel model](./Microsoft_FPA_Forecast.xlsx)
+[Download the Excel model](./Microsoft_FP%26A%20Project.xlsx)
