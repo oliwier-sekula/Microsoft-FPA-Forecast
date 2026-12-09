@@ -2,8 +2,7 @@
 
 An Excel portfolio project forecasting Microsoft’s FY2027 revenue and operating income using Q1 FY2027 results and historical financial statements.
 
-
-![Microsoft revenue, operating income and margin for FY2025–FY2027, including the FY2027 forecast](./executive-summary.png)
+<img width="1278" height="632" alt="executive-summary" src="https://github.com/user-attachments/assets/cba7075f-eede-4fa2-b258-573639c058c7" />
 
 
 ## Results
